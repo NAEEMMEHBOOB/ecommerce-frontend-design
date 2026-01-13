@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Web list Veiw</title>
+        <link rel="stylesheet" href="stylesheet.css">
+        <!-- <link rel="responsive" href="responsive.css"> -->
+        <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+
+    </head>
+    <body>
+        <header class="header">
+            <div class="brand-logo">
+            <div class="logo-w-bg">
+                <div class="logo">
+                    <div>
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="brand-name">
+                <h2>Naeem</h2>
+            </div>
+            </div>
+            <div class="search-bar">
+            <input type="text" placeholder="Search..." />
+            <div class="category-dropdown">
+                <h4>All Categories </h>
+                <i class="fa-solid fa-caret-down"></i>
+            </div>
+            <button>Search</button>
+            </div>
+            <div class="nav-links">
+            <div class="nav-item">
+                <i class="fa-solid fa-user"></i><br>
+                <span>Profile</span>
+            </div>
+            
+            <div class="nav-item">
+                <i class="fa-solid fa-message"></i><br>
+                <span>Message</span>
+            </div>
+            
+            <div class="nav-item">
+                <i class="fa-solid fa-heart"></i><br>
+                <span>Order</span>
+            </div>
+            
+            <div class="nav-item">
+                <i class="fa-solid fa-cart-shopping"></i><br>
+                <span>My Cart</span>
+            </div>
+            </div>
+        </header>
+        <div class="main-menu">
+            <div>
+                <i class="fa-solid fa-bars"></i></div>
+                <a href="#">All Categories</a>
+                <a href="#">Hot Offers</a>
+                <a href="#">Gift boxes</a>
+                <a href="#">Projects</a>
+                <a href="#">Menu items</a>
+                <a href="#">Help</a>
+                    <i class="fa-solid fa-caret-down"></i>
+                <div class="language">
+                    <select>
+                        <option>Language</option>
+                        <option>English</option>
+                        <option>Chainese</option>
+                        <option>French</option>
+                    </select>
+                </div>
+                <div class="language-dropdown">
+                    <button class="lang-btn" id="langBtn">
+                        <img id="langFlag" src="./images/assets/Layout1/Image/flags/US@2x.png" alt="English">
+                        <span id="langText">EN</span>
+                        <i class="fa-solid fa-caret-down"></i>
+                    </button>
+                
+                    <ul class="lang-menu" id="langMenu">
+                        <li data-lang="EN" data-flag="images/flags/us.png">
+                            <img src="images/flags/us.png"> English
+                        </li>
+                        <li data-lang="ES" data-flag="images/flags/es.png">
+                            <img src="images/flags/es.png"> Spanish
+                        </li>
+                        <li data-lang="FR" data-flag="images/flags/fr.png">
+                            <img src="images/flags/fr.png"> French
+                        </li>
+                        <li data-lang="DE" data-flag="images/flags/de.png">
+                            <img src="images/flags/de.png"> German
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </body>
+</html>
